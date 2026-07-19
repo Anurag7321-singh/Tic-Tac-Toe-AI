@@ -1,6 +1,6 @@
-# 🧠 Tic-Tac-Toe AI – Unbeatable AI Opponent with Minimax + Multiplayer Mode
+#  Tic-Tac-Toe AI – Unbeatable AI Opponent with Minimax + Multiplayer Mode
 
-## 📖 Description
+##  Description
 This project implements a **Tic-Tac-Toe game** in Python with two modes:
 1. **Human vs AI** – Powered by the Minimax algorithm (with Alpha-Beta pruning), making the AI unbeatable.
 2. **Multiplayer Mode** – Play against another human locally.
@@ -9,7 +9,7 @@ It also offers both **CLI (terminal-based)** and **Streamlit (GUI)** versions fo
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 - **Language:** Python
 - **Libraries:**
   - `numpy`
@@ -18,7 +18,7 @@ It also offers both **CLI (terminal-based)** and **Streamlit (GUI)** versions fo
 
 ---
 
-## ✨ Features
+##  Features
 - Human vs AI gameplay
 - Multiplayer mode (Human vs Human)
 - Unbeatable AI with Minimax algorithm
@@ -29,7 +29,7 @@ It also offers both **CLI (terminal-based)** and **Streamlit (GUI)** versions fo
 ---
 
 
-🙌 Credits
+ Credits
 - Developed by: Anurag Pratap Singh
 
 
